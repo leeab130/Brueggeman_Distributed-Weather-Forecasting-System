@@ -1,0 +1,125 @@
+2025-10-14 11:46:27,421 [INFO] Server started on 127.0.0.1:5000
+2025-10-14 11:46:27,422 [INFO] Waiting for a client connection...
+2025-10-14 11:47:10,026 [INFO] Connected by ('127.0.0.1', 52136)
+2025-10-14 11:47:10,027 [INFO] Authentication successful for ('127.0.0.1', 52136) | City: Boston
+2025-10-14 11:47:10,625 [INFO] Error fetching weather data: Expecting value: line 1 column 1 (char 0)
+2025-10-14 11:47:10,627 [INFO] Weather API error.
+2025-10-14 11:47:10,628 [INFO] Connection with ('127.0.0.1', 52136) closed.
+2025-10-14 11:47:10,628 [INFO] Waiting for a client connection...
+2025-10-14 11:49:59,687 [INFO] Server started on 127.0.0.1:5000
+2025-10-14 11:49:59,687 [INFO] Waiting for a client connection...
+2025-10-14 11:50:14,870 [INFO] Connected by ('127.0.0.1', 52179)
+2025-10-14 11:50:14,875 [INFO] Authentication successful for ('127.0.0.1', 52179) | City: New York
+2025-10-14 11:50:15,684 [INFO] Error fetching weather data: 'results'
+2025-10-14 11:50:15,687 [INFO] Weather API error.
+2025-10-14 11:50:15,687 [INFO] Connection with ('127.0.0.1', 52179) closed.
+2025-10-14 11:50:15,688 [INFO] Waiting for a client connection...
+2025-10-14 11:52:50,103 [INFO] Server started on 127.0.0.1:5000
+2025-10-14 11:52:50,103 [INFO] Waiting for a client connection...
+2025-10-14 11:53:15,685 [INFO] Connected by ('127.0.0.1', 52209)
+2025-10-14 11:53:15,686 [INFO] Authentication successful for ('127.0.0.1', 52209) | City: Boston
+2025-10-14 11:53:16,286 [INFO] Error fetching weather data: 'results'
+2025-10-14 11:53:16,289 [INFO] Weather API error.
+2025-10-14 11:53:16,290 [INFO] Connection with ('127.0.0.1', 52209) closed.
+2025-10-14 11:53:16,290 [INFO] Waiting for a client connection...
+2025-10-14 12:05:03,032 [INFO] Server started on 127.0.0.1:5000
+2025-10-14 12:05:03,033 [INFO] Waiting for a client connection...
+2025-10-14 12:05:22,046 [INFO] Connected by ('127.0.0.1', 52304)
+2025-10-14 12:05:22,046 [INFO] Authentication successful for ('127.0.0.1', 52304) | City: New York
+2025-10-14 12:05:22,970 [INFO] Error fetching weather data: 'results'
+2025-10-14 12:05:22,973 [INFO] Weather API error.
+2025-10-14 12:05:22,974 [INFO] Connection with ('127.0.0.1', 52304) closed.
+2025-10-14 12:05:22,976 [INFO] Waiting for a client connection...
+2025-10-14 12:10:29,126 [INFO] Server started on 127.0.0.1:5000
+2025-10-14 12:10:29,126 [INFO] Waiting for a client connection...
+2025-10-14 12:10:49,426 [INFO] Connected by ('127.0.0.1', 52397)
+2025-10-14 12:10:49,427 [INFO] Authentication successful for ('127.0.0.1', 52397) | City: New York
+2025-10-14 12:10:50,012 [INFO] Error fetching weather data: name 'weather_data' is not defined
+2025-10-14 12:10:50,016 [INFO] Weather API error.
+2025-10-14 12:10:50,016 [INFO] Connection with ('127.0.0.1', 52397) closed.
+2025-10-14 12:10:50,017 [INFO] Waiting for a client connection...
+2025-10-15 23:00:48,200 [INFO] Server started on 127.0.0.1:5000
+2025-10-15 23:00:48,200 [INFO] Waiting for a client connection...
+2025-10-15 23:01:09,196 [INFO] Connected by ('127.0.0.1', 57158)
+2025-10-15 23:01:09,197 [INFO] Authentication successful for ('127.0.0.1', 57158) | City: New York
+2025-10-15 23:01:11,048 [INFO] Error fetching weather data: name 'weather_data' is not defined
+2025-10-15 23:01:11,054 [INFO] Weather API error.
+2025-10-15 23:01:11,054 [INFO] Connection with ('127.0.0.1', 57158) closed.
+2025-10-15 23:01:11,055 [INFO] Waiting for a client connection...
+2025-10-16 11:16:21,219 [INFO] Server started on 127.0.0.1:5000
+2025-10-16 11:16:21,219 [INFO] Waiting for a client connection...
+2025-10-16 11:16:38,838 [INFO] Connected by ('127.0.0.1', 49898)
+2025-10-16 11:16:38,838 [INFO] Authentication successful for ('127.0.0.1', 49898) | City: New York
+2025-10-16 11:16:39,434 [INFO] Error fetching weather data: name 'weather_data' is not defined
+2025-10-16 11:16:39,437 [INFO] Weather API error.
+2025-10-16 11:16:39,439 [INFO] Connection with ('127.0.0.1', 49898) closed.
+2025-10-16 11:16:39,439 [INFO] Waiting for a client connection...
+2025-10-16 11:18:11,876 [INFO] Server started on 127.0.0.1:5000
+2025-10-16 11:18:11,876 [INFO] Waiting for a client connection...
+2025-10-16 11:18:31,603 [INFO] Connected by ('127.0.0.1', 64019)
+2025-10-16 11:18:31,603 [INFO] Authentication successful for ('127.0.0.1', 64019) | City: New York
+2025-10-16 11:18:32,176 [INFO] Forecast sent to ('127.0.0.1', 64019): {'city': 'New York', 'forecast': 'Average temperature next 12 hours: 11.26°C', 'timestamp': '2025-10-16T15:18:32.165881'}
+2025-10-16 11:18:32,176 [INFO] Connection with ('127.0.0.1', 64019) closed.
+2025-10-16 11:18:32,176 [INFO] Waiting for a client connection...
+2025-10-16 11:26:09,589 [INFO] Server started on 127.0.0.1:5000
+2025-10-16 11:26:09,590 [INFO] Waiting for a client connection...
+2025-10-16 11:29:14,608 [INFO] Connected by ('127.0.0.1', 63613)
+2025-10-16 11:29:14,609 [INFO] Authentication successful for ('127.0.0.1', 63613) | City: Boston
+2025-10-16 11:29:15,274 [INFO] Forecast sent to ('127.0.0.1', 63613): {'city': 'Boston', 'forecast': 'Average temperature next 12 hours: 11.26°C', 'timestamp': '2025-10-16T15:29:15.273332'}
+2025-10-16 11:29:15,274 [INFO] Connection with ('127.0.0.1', 63613) closed.
+2025-10-16 11:29:15,274 [INFO] Waiting for a client connection...
+2025-10-16 11:29:49,324 [INFO] Connected by ('127.0.0.1', 63620)
+2025-10-16 11:29:49,325 [INFO] Authentication successful for ('127.0.0.1', 63620) | City:  
+2025-10-16 11:29:49,866 [INFO] Forecast sent to ('127.0.0.1', 63620): {'city': ' ', 'forecast': 'Average temperature next 12 hours: 11.26°C', 'timestamp': '2025-10-16T15:29:49.866261'}
+2025-10-16 11:29:49,866 [INFO] Connection with ('127.0.0.1', 63620) closed.
+2025-10-16 11:29:49,867 [INFO] Waiting for a client connection...
+2025-10-16 11:30:07,642 [INFO] Connected by ('127.0.0.1', 62526)
+2025-10-16 11:30:07,642 [INFO] Authentication successful for ('127.0.0.1', 62526) | City: New York
+2025-10-16 11:30:08,201 [INFO] Forecast sent to ('127.0.0.1', 62526): {'city': 'New York', 'forecast': 'Average temperature next 12 hours: 11.26°C', 'timestamp': '2025-10-16T15:30:08.200090'}
+2025-10-16 11:30:08,202 [INFO] Connection with ('127.0.0.1', 62526) closed.
+2025-10-16 11:30:08,202 [INFO] Waiting for a client connection...
+2025-10-16 11:30:22,759 [INFO] Connected by ('127.0.0.1', 62529)
+2025-10-16 11:30:22,760 [INFO] Authentication successful for ('127.0.0.1', 62529) | City: Toyko
+2025-10-16 11:30:23,268 [INFO] Forecast sent to ('127.0.0.1', 62529): {'city': 'Toyko', 'forecast': 'Average temperature next 12 hours: 11.26°C', 'timestamp': '2025-10-16T15:30:23.265272'}
+2025-10-16 11:30:23,269 [INFO] Connection with ('127.0.0.1', 62529) closed.
+2025-10-16 11:30:23,269 [INFO] Waiting for a client connection...
+2025-10-16 11:30:58,732 [INFO] Connected by ('127.0.0.1', 62536)
+2025-10-16 11:30:58,733 [INFO] Authentication successful for ('127.0.0.1', 62536) | City: Boston
+2025-10-16 11:30:59,295 [INFO] Forecast sent to ('127.0.0.1', 62536): {'city': 'Boston', 'forecast': 'Average temperature next 12 hours: 11.26°C', 'timestamp': '2025-10-16T15:30:59.289100'}
+2025-10-16 11:30:59,295 [INFO] Connection with ('127.0.0.1', 62536) closed.
+2025-10-16 11:30:59,298 [INFO] Waiting for a client connection...
+2025-10-16 11:35:24,580 [INFO] Server started on 127.0.0.1:5000
+2025-10-16 11:35:24,580 [INFO] Waiting for a client connection...
+2025-10-16 11:35:37,318 [INFO] Connected by ('127.0.0.1', 52546)
+2025-10-16 11:35:37,319 [INFO] Authentication successful for ('127.0.0.1', 52546) | City: New York
+2025-10-16 11:35:37,967 [INFO] Forecast sent to ('127.0.0.1', 52546): {'city': 'New York', 'forecast': 'Average temperature next 12 hours: 10.0°C', 'timestamp': '2025-10-16T15:35:37.967230'}
+2025-10-16 11:35:37,968 [INFO] Connection with ('127.0.0.1', 52546) closed.
+2025-10-16 11:35:37,968 [INFO] Waiting for a client connection...
+2025-10-16 11:35:54,740 [INFO] Connected by ('127.0.0.1', 56218)
+2025-10-16 11:35:54,741 [INFO] Authentication successful for ('127.0.0.1', 56218) | City: Toyko
+2025-10-16 11:35:54,741 [INFO] City 'Toyko' not found in coordinate list. Defaulting to Berlin.
+2025-10-16 11:35:55,289 [INFO] Forecast sent to ('127.0.0.1', 56218): {'city': 'Toyko', 'forecast': 'Average temperature next 12 hours: 11.26°C', 'timestamp': '2025-10-16T15:35:55.280398'}
+2025-10-16 11:35:55,289 [INFO] Connection with ('127.0.0.1', 56218) closed.
+2025-10-16 11:35:55,293 [INFO] Waiting for a client connection...
+2025-10-16 11:36:11,317 [INFO] Connected by ('127.0.0.1', 58771)
+2025-10-16 11:36:11,317 [INFO] Authentication successful for ('127.0.0.1', 58771) | City: London
+2025-10-16 11:36:11,859 [INFO] Forecast sent to ('127.0.0.1', 58771): {'city': 'London', 'forecast': 'Average temperature next 12 hours: 10.89°C', 'timestamp': '2025-10-16T15:36:11.858588'}
+2025-10-16 11:36:11,860 [INFO] Connection with ('127.0.0.1', 58771) closed.
+2025-10-16 11:36:11,860 [INFO] Waiting for a client connection...
+2025-10-16 11:48:18,303 [INFO] Server started on 127.0.0.1:5000
+2025-10-16 11:48:18,303 [INFO] Waiting for a client connection...
+2025-10-16 11:49:12,498 [INFO] Connected by ('127.0.0.1', 65491)
+2025-10-16 11:49:12,498 [INFO] Authentication successful for ('127.0.0.1', 65491) | City: Toyko
+2025-10-16 11:49:12,499 [INFO] City 'Toyko' not found in coordinate list. Defaulting to Berlin.
+2025-10-16 11:49:13,156 [INFO] Forecast sent to ('127.0.0.1', 65491): {'city': 'Toyko', 'forecast': 'Average temperature next 12 hours: 11.26°C', 'timestamp': '2025-10-16T15:49:13.154841'}
+2025-10-16 11:49:13,157 [INFO] Connection with ('127.0.0.1', 65491) closed.
+2025-10-16 11:49:13,157 [INFO] Waiting for a client connection...
+2025-10-16 11:50:07,400 [INFO] Connected by ('127.0.0.1', 50256)
+2025-10-16 11:50:07,401 [INFO] Authentication successful for ('127.0.0.1', 50256) | City: london
+2025-10-16 11:50:07,949 [INFO] Forecast sent to ('127.0.0.1', 50256): {'city': 'london', 'forecast': 'Average temperature next 12 hours: 10.89°C', 'timestamp': '2025-10-16T15:50:07.948068'}
+2025-10-16 11:50:07,980 [INFO] Connection with ('127.0.0.1', 50256) closed.
+2025-10-16 11:50:08,000 [INFO] Waiting for a client connection...
+2025-10-16 11:50:48,205 [INFO] Connected by ('127.0.0.1', 50261)
+2025-10-16 11:50:48,206 [INFO] Authentication failed for ('127.0.0.1', 50261)
+2025-10-16 11:50:48,206 [INFO] Connection with ('127.0.0.1', 50261) closed.
+2025-10-16 11:50:48,207 [INFO] Waiting for a client connection...
